@@ -390,13 +390,13 @@
     <header class="hero">
       <span class="eyebrow">PandaZen</span>
       <h1>FullMind Privacy Policy</h1>
-      <p class="meta">Effective date: July 8, 2026</p>
+      <p class="meta">Effective date: October 23, 2026</p>
       <p class="note">This page explains what information FullMind uses, why it is used, and the choices available to you.</p>
 
       <div class="hero-grid">
         <div class="hero-card">
           <h3>What this policy covers</h3>
-          <p>FullMind combines local meditation playback with optional cloud-backed features like sign-in, Premium sync, analytics, community browsing, creator interest flows, issue reporting, and ad-supported surfaces for eligible users.</p>
+          <p>FullMind combines local meditation playback with optional cloud-backed features like sign-in, Premium sync, analytics, community browsing, YouTube-powered scene matching, issue reporting, and ad-supported surfaces for eligible users.</p>
         </div>
 
         <div class="hero-card">
@@ -417,6 +417,7 @@
         <a href="#information">Information We Process</a>
         <a href="#use">How We Use Information</a>
         <a href="#providers">Service Providers</a>
+        <a href="#youtube">YouTube API Services</a>
         <a href="#ads">Ads and Identifiers</a>
         <a href="#local">Local Storage</a>
         <a href="#premium">Premium and Billing</a>
@@ -430,8 +431,8 @@
 
     <section id="overview">
       <div class="section-title"><span class="mark"></span><h2>Overview</h2></div>
-      <p>This Privacy Policy applies to FullMind on Apple platforms, including iPhone, iPad, and compatible Mac installs that run the iPad version.</p>
-      <p>FullMind combines local meditation playback with optional cloud-backed features such as sign-in, Premium entitlement sync, creator interest flows, community browsing, issue reports, and analytics.</p>
+      <p>This Privacy Policy applies to FullMind on supported Android and Apple devices, including phones, tablets, televisions, iPhone, iPad, and compatible Mac installs that run the iPad version.</p>
+      <p>FullMind combines local meditation playback with optional cloud-backed features such as sign-in, Premium entitlement sync, creator interest flows, community browsing, YouTube-powered scene matching, issue reports, and analytics.</p>
     </section>
 
     <section id="information">
@@ -442,6 +443,7 @@
         <li>Profile and access state such as monk name, Premium entitlement, legacy trial status, and related access records.</li>
         <li>Meditation usage such as selected scenes, mixer state, session start, pause, resume, completion, like prompts, and local history buckets.</li>
         <li>Community and feedback data such as shared scene metadata, shared voice metadata, likes, bookmarks, view counters, issue reports, and feature suggestions.</li>
+        <li>When you intentionally share a supported public YouTube URL with FullMind, the public video ID and public metadata returned by YouTube, such as the title, description, tags, and channel.</li>
         <li>Technical data such as crash traces, performance traces, screen analytics, device-side identifiers exposed to integrated SDKs, and ad request context for eligible users.</li>
       </ul>
     </section>
@@ -454,17 +456,30 @@
         <li>Save and restore scenes, mixer settings, ZenHeart preferences, history, and anti-spam local state.</li>
         <li>Measure app stability, performance, feature usage, and completion flows so the app can improve over time.</li>
         <li>Operate community content, moderation signals, creator-interest submissions, and user-request workflows.</li>
+        <li>Use public YouTube video metadata to rank scene suggestions for a link you choose to share.</li>
         <li>Limit or measure advertising for users who are eligible to see ads.</li>
       </ul>
     </section>
 
     <section id="providers">
       <div class="section-title"><span class="mark"></span><h2>Service Providers and Cloud Infrastructure</h2></div>
-      <p>FullMind uses third-party infrastructure and SDKs to operate cloud-backed features on Apple devices.</p>
+      <p>FullMind uses third-party infrastructure and SDKs to operate cloud-backed features on supported devices.</p>
       <ul>
         <li>Supabase is used for authentication, profile records, Premium-related account state, community content records, likes, reports, and other cloud-backed app data.</li>
         <li>Firebase Analytics, Crashlytics, and Performance Monitoring are used to measure product usage, diagnose failures, and understand runtime performance.</li>
         <li>Google Mobile Ads SDK is integrated for ad-supported experiences shown only to eligible users.</li>
+        <li>YouTube Data API v3 is used to retrieve public metadata for a supported public YouTube URL that you intentionally share with FullMind.</li>
+      </ul>
+    </section>
+
+    <section id="youtube">
+      <div class="section-title"><span class="mark"></span><h2>YouTube API Services</h2></div>
+      <p>FullMind uses YouTube API Services when you intentionally share a supported public YouTube URL. The app extracts the public video ID and sends it to a Supabase Edge Function, which requests public metadata such as the title, description, tags, and channel from the YouTube Data API v3. FullMind uses that metadata to rank scene suggestions.</p>
+      <p>This feature does not download, play, rehost, or extract audio from the YouTube video, and it does not access your YouTube account, viewing history, subscriptions, or private videos. The shared URL and returned metadata are processed for the matching request and are not intentionally stored in your FullMind profile. Infrastructure providers may retain limited security and operational logs under their own policies. You can avoid this processing by not sharing a YouTube link with FullMind.</p>
+      <ul>
+        <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+        <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li><a href="https://security.google.com/settings/security/permissions">Google security permissions</a></li>
       </ul>
     </section>
 
@@ -486,7 +501,7 @@
 
     <section id="premium">
       <div class="section-title"><span class="mark"></span><h2>Premium, Billing, and Trials</h2></div>
-      <p>On Apple platforms, subscriptions, renewals, cancellations, and payment processing are handled by Apple through the App Store.</p>
+      <p>Subscriptions, renewals, cancellations, and payment processing are handled by Apple through the App Store on Apple platforms and by Google through Google Play Billing on Android.</p>
       <p>FullMind receives entitlement-related information needed to unlock or restore Premium access, validate purchase state, and determine whether a user should see ad-supported or Premium-only experiences.</p>
     </section>
 
@@ -501,7 +516,7 @@
 
     <section id="choices">
       <div class="section-title"><span class="mark"></span><h2>Your Choices</h2></div>
-      <p>You can choose whether to sign in, whether to use cloud-backed community features, and whether to submit issue reports or feature requests.</p>
+      <p>You can choose whether to sign in, whether to use cloud-backed community features, whether to share a YouTube URL, and whether to submit issue reports or feature requests.</p>
       <p>You can also delete your account from inside the app. Some records may still be retained where needed for billing support, fraud prevention, legal compliance, security, or basic service integrity.</p>
       <ul>
         <li>You can uninstall the app to remove local app data stored on that device.</li>
